@@ -1,0 +1,9 @@
+[project]
+name = "kaisail-b2b-mcp"
+version = "1.0.0"
+description = "MCP server for KaiSail Labs' 8 daily-refreshed public B2B datasets"
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27.0"]
+
+[project.scripts]
+kaisail-b2b-mcp = "kaisail_b2b_mcp.server:main"
